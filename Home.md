@@ -2,6 +2,16 @@ Welcome to the Concord Voice Desktop wiki!
 
 The desktop app is how you join servers, talk, and chat from your computer. Get the newest version from the [Releases page](https://github.com/Concord-Voice/Desktop/releases/latest).
 
+## New here?
+
+* **[Installing](https://github.com/Concord-Voice/Desktop/wiki/Installing)** - Pick the right file for your computer and get set up.
+* **[Getting around](https://github.com/Concord-Voice/Desktop/wiki/Getting-Around)** - A tour of the main window, voice controls, and keyboard shortcuts.
+* **[Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety)** - Ten minutes of setup that keeps your account and your history yours.
+* **[Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)** - Use the app with a server someone runs themselves.
+* **[Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)** - Fixes for the usual microphone, camera, and update problems.
+
+## Settings guides
+
 Start with [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings) for a tour of the desktop client.
 Make it comfortable before your next call. Your microphone can wait its turn.
 The eight settings guides cover:
@@ -15,12 +25,7 @@ The eight settings guides cover:
 * **[Accessibility](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Accessibility)** - Adjust the display, motion, and text-to-speech playback.
 * **[About & Updates](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-About-%26-Updates)** - Check versions, updates, device permissions, and legal documents.
 
-## What is next?
-
-The desktop wiki still needs:
-
-* An interface walkthrough.
-* Account-safety tips.
+## Good to know
 
 The settings guides describe current controls, including features marked as planned or unavailable.
 See [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings) for the menu's rollout note.

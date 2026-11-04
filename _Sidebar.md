@@ -1,5 +1,11 @@
 [Home](https://github.com/Concord-Voice/Desktop/wiki/Home)
 
+* [Installing](https://github.com/Concord-Voice/Desktop/wiki/Installing)
+* [Getting around](https://github.com/Concord-Voice/Desktop/wiki/Getting-Around)
+* [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety)
+* [Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)
+* [Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)
+
 [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings)
 
 * **[Appearance](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Appearance)**
