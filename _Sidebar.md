@@ -47,7 +47,7 @@
   * [Profile Information](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#profile-information)
   * [Subscription](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#subscription)
   * [NSFW Content Access](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#nsfw-content-access)
-  * [Danger Zone](github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#danger-zone)
+  * [Danger Zone](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#danger-zone)
 * **[Security](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security)**
   * [Change Password](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security#change-password)
   * [Multi-Factor Authentication](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security#multi-factor-authentication)
