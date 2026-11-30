@@ -1,4 +1,4 @@
-Get Concord Voice onto your computer. It takes about two minutes, and most of that is your download speed.
+Install Desktop on Windows, macOS, or Linux. If you already have the app and an update failed, go to [Updates and update problems](https://github.com/Concord-Voice/Desktop/wiki/Updates-and-update-problems).
 
 Every file is on the [latest release page](https://github.com/Concord-Voice/Desktop/releases/latest). Pick the one that matches your system.
 
@@ -29,28 +29,28 @@ The `.zip`, `.yml`, and `.sig` files on the release page are for the app's own u
 
 1. Open the `.dmg` file.
 2. Drag **Concord Voice** into **Applications**.
-3. Open it from Applications. The app is signed and notarized by Apple, so macOS opens it without a warning.
+3. Open it from Applications. The release uses code signing and Apple notarization. Opening it from Applications also gives the updater a writable installation.
 
 ### Linux
 
-Use the package your system knows. Replace the file name with the one you downloaded.
+Open a terminal in the download directory. Choose only the command for your package format. The examples use the x64 files from v0.4.1. Substitute the actual file name for another release or architecture.
 
 ```bash
 # Debian, Ubuntu, Mint
-sudo apt install ./concord-voice_<version>_linux-x64.deb
+sudo apt install ./concord-voice_0.4.1_linux-x64.deb
 
 # Fedora and other RPM systems
-sudo dnf install ./concord-voice-<version>-linux-x64.rpm
+sudo dnf install ./concord-voice-0.4.1-linux-x64.rpm
 
 # AppImage
-chmod +x ConcordVoice-<version>-linux-x64.AppImage
-./ConcordVoice-<version>-linux-x64.AppImage
+chmod +x ConcordVoice-0.4.1-linux-x64.AppImage
+./ConcordVoice-0.4.1-linux-x64.AppImage
 ```
 
 ## First start
 
-1. Choose where to connect. **Concord Voice** is our hosted service and the default. **Self-Hosted** connects to a server that someone runs on their own hardware. See [Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server).
-2. Create an account, or sign in. You can use email and a password, or sign in with Apple or Google.
+1. Choose where to connect. **Concord Voice** is our hosted service and the default. **Connect to Self-Hosted Server** connects to a server that someone runs on their own hardware. See [Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server).
+2. Create an account, or sign in. Use email and a password, or choose an identity provider that your service offers.
 3. Set up multi-factor authentication and save your recovery key. The [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety) page explains why, and it is shorter than the explanation you would give your friends after losing your account.
 
 ## Updates

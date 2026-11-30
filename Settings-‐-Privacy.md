@@ -120,7 +120,9 @@ Choose who can see the status you write for yourself.
 
 #### Exceptions
 
-You can hide your custom status from selected friends.
+Open **Exceptions**, then **Add exceptions** to exclude people from your current Custom Status audience. A selected group expands into individual accounts when you save.
+The server needs those account IDs to stop delivery. The grouping itself stays in the encrypted preference.
+A newly excluded viewer receives a clear event for a previously visible status. The exclusions also apply when that viewer reconnects.
 
 ## Activity History
 
@@ -148,6 +150,7 @@ Use the choices shown for your instance.
 
 Turning Activity History off deletes its stored record and stops new recording.
 **Delete history and turn off** does the same in one explicit action.
-Check the result before treating deletion as complete.
+Check the result before treating deletion as complete. This control only deletes Activity History.
+To erase the account, use [Account → Danger Zone](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Account#danger-zone).
 
 For data-handling details, read the [Concord Voice Privacy Policy](https://github.com/Concord-Voice/Desktop/blob/main/docs/privacy-policy.md).

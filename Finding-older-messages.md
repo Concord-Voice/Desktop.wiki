@@ -22,6 +22,10 @@ A search in direct messages stays in the open conversation. If you are looking f
 
 A partial search can turn up zero matches. Check the progress line before you decide the message is gone.
 
+## If the message still does not turn up
+
+Check which conversation you searched, how far back Desktop looked, and whether your device can read the text. A message outside your visible history cannot produce a readable match. A group chat has its own history, even if the same friend sent the message. See [Keeping and removing messages](https://github.com/Concord-Voice/Desktop/wiki/Keeping-and-removing-messages).
+
 ## Where the words go
 
 Your device builds the index from messages it can decrypt. The server handles requests for older history. Your search terms and decrypted results stay on your computer. The app discards the index when its session ends.

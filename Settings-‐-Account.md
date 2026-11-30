@@ -1,4 +1,4 @@
-Use Account to edit your profile, review subscription access, and choose your age-access preference.
+Use Account to edit your profile, review subscription access, choose your age-access preference, or erase your account.
 
 ## Profile Information
 
@@ -48,11 +48,15 @@ Open **View benefits** to see the available features. Close it when you only nee
 If you have a code from Concord Voice, enter it under **Redeem a code**.
 Submit the code and check the result before assuming your access changed.
 
-### Compare planned options
+### When billing controls appear
 
-**Compare planned options** opens the [product comparison page](https://concordvoice.com/compare/).
-Paid subscriptions are planned. Options and prices may change.
-The compact Settings summary does not list separate personal, group, or server plan catalogs.
+Your service decides whether it offers billing. A supported shell and an account eligible to purchase can show **Choose a plan**.
+Select **Monthly** or **Yearly** to compare the prices this service returns. The purchase button opens checkout.
+An existing paying account can see **Manage subscription** for its payment method, plan and invoices.
+A member using a friend's Wing seat must leave that Wing before buying a separate plan.
+
+When the page shows **Compare planned options**, the link opens the [product comparison](https://concordvoice.com/compare/).
+That link alone does not offer checkout. A self-hosted service can provide premium features through its server policy.
 
 Password changes now live under [Security → Change Password](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security#change-password).
 
@@ -77,3 +81,12 @@ You can find the specific code that manages the DoB functionality in the followi
 * [ageClaimService.ts](https://github.com/Concord-Voice/Desktop/blob/main/desktop/src/renderer/services/system/ageClaim/ageClaimService.ts#L95)
 * [age/handler.go](https://github.com/Concord-Voice/Self-Hosted/blob/main/services/control-plane/internal/age/handler.go#L66)
 * [table schema - migration 000069](https://github.com/Concord-Voice/Self-Hosted/blob/main/services/control-plane/migrations/000069_age_verification.up.sql#L8) _(this number was a WILDLY ironic coincidence, I swear)_
+
+## Danger Zone
+
+**Erase account** permanently erases the account on the selected service. It can affect direct conversations and servers you own.
+If a server should continue under another owner, transfer it first. Review each listed multi-member server and acknowledge the impact.
+
+The button stays unavailable until Concord loads the owned-server list and you acknowledge the listed servers.
+The confirmation asks you to prove your identity. If Concord asks for an email link, return through that link and review the acknowledgements again.
+**Cancel** leaves the account in place. For a lost device, use **Security → Active Sessions** to revoke its session instead.

@@ -26,10 +26,22 @@ See [Connecting to a self-hosted server](https://github.com/Concord-Voice/Deskto
 
 ## I lost my phone or my authenticator
 
-Sign in with a backup code or another MFA method. Then remove the lost method in [Settings → Security](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security#multi-factor-authentication). If you have no method left, use your recovery key. The [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety) page covers how to avoid this spot next time.
+Sign in with a backup code or another MFA method. Then remove the lost method in [Settings → Security](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Security#multi-factor-authentication). If you cannot complete sign-in, use the available [account recovery routes](https://github.com/Concord-Voice/Desktop/wiki/Recovering-your-account). The [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety) page covers how to avoid this spot next time.
+
+## A message appears, but my friend never gets it
+
+Check the status beside your message. If the server reports a message storage limit, it refused the write. Save your text and contact the operator. See [Sending and managing messages](https://github.com/Concord-Voice/Desktop/wiki/Sending-and-managing-messages#did-it-actually-send).
+
+## I can see a screen share but cannot hear its app
+
+Check the source and the **Stream Audio** label on the sharing computer. On your own device, check the share's volume and mute state separately from the participant's voice. See [Calls and screen sharing](https://github.com/Concord-Voice/Desktop/wiki/Calls-and-screen-sharing#send-the-right-sound).
+
+## The update warning keeps coming back
+
+Check **App Version** and **SPA Build** and read the warning text. For a signature warning, follow [Updates and update problems](https://github.com/Concord-Voice/Desktop/wiki/Updates-and-update-problems#if-desktop-refuses-an-update). For an interface difference on a self-hosted service, check the installed Desktop version.
 
 ## Still stuck?
 
-Check the pinned Known Issues list in the [feedback repository](https://github.com/Concord-Voice/Concord-Voice/issues). If your problem is not there, open an issue. Include your app version from **Settings → About & Updates**, your operating system, and what you expected to happen.
+Check the pinned Known Issues list in the [feedback repository](https://github.com/Concord-Voice/Feedback/issues). If your problem is not there, open an issue. Include your app version from **Settings → About & Updates**, your operating system, and what you expected to happen.
 
 Found a security problem? Email security@concordvoice.com instead. Do not open a public issue for it.

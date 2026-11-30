@@ -5,17 +5,23 @@ If the operating system blocks a device, review [About & Updates → System Perm
 
 ## Device Configuration
 
-Choose the devices you want to use. If a test or preview control is available for a device, use it before a call. It is much easier to fix a silent mic here than while everyone is waiting for you to say something.
+Open **Audio Configuration** for Input and Output, or **Video Configuration** for Camera. Use **Test** beside the device before a call. It is much easier to fix a silent mic here than while everyone is waiting for you to say something.
 
 ### Input
 
 Input is the microphone other people hear. Default is **System Default**.
+Press **Test** and speak at your usual distance. The meter shows the signal *before* the gate, even while the gate blocks transmission.
+A peak at 0 dBFS can indicate clipping. Lower the microphone gain and try again. The test uses applied settings.
 
 ### Output
 
 Output is the speakers, headphones, or earbuds you hear. Default is **System Default**.
+**Output Volume** controls incoming audio from 0% to 200%. Start at 100%. A higher volume can distort a loud signal.
 
 ### Camera
+
+Use **Test** to open the local camera preview, then **Stop Preview**. A call on another connection can hold the camera.
+Return to that connection before trying to start a competing device test.
 
 Camera is the video other people see when you turn it on, like a webcam (astral projections may vary). Default is **System Default**.
 
@@ -50,8 +56,18 @@ In Basic Settings, the Minimum, Low, Moderate, and Standard presets use Silence 
 * **Noise Cancellation** filters background noise so other people hear more of your voice and less of your room. It can also affect sounds you meant to send, such as music. Default is **On**.
 * **Echo Cancellation** reduces the sound from your speakers that your microphone picks up and sends back to everyone. Headphones help too. Default is **On**.
 * **Auto Gain Control** adjusts your microphone level as you move closer to or farther from it. This can keep your voice more even, but it can also lift background noise during quiet moments. Test it with your own mic and room.
-* **Input Noise Gate** blocks sound below the Gate Threshold you choose. Watch the input meter while you talk and while you are quiet, then set the threshold between those levels. A loud keyboard tap can still get through: the gate measures level, not whether a sound is speech. Default is **Off**.
->The threshold uses **dBFS**, or decibels relative to full scale. Its values are negative. A threshold closer to **0 dBFS** takes a louder sound to open the gate. One closer to **-80 dBFS** lets quieter sounds through. Auto Gain Control can change the level the gate sees, so test the two together.
+* **Noise Gate** controls whether quiet microphone sounds go through. **Dynamic** is the default. It learns during a call or microphone test. When voice and room noise overlap, it favors letting sound through.
+* **Auto Calibrate** and **Manual Calibrate** appear when effective Auto Gain Control is off. These modes use a fixed threshold. **Off** leaves the gate open.
+
+#### Calibrate a microphone
+
+1. Choose **Auto Calibrate**, then **Start calibration**.
+2. Stay quiet during the room sample. When prompted, select **Start reading** and read the sample in your usual voice.
+3. Select **Done reading** when the control becomes available. Review the suggested threshold. If room noise and voice overlap, the app may offer no recommendation.
+4. Select **Use threshold** to add the suggestion to pending settings. Select **Apply**, then test again.
+
+The threshold uses dBFS, the signal level relative to full scale. A value closer to zero takes a louder sound to open the gate.
+A keyboard tap can still open it. The gate measures level, not words.
 
 * **Boost Quiet Users** raises incoming audio when someone is too quiet to hear comfortably. When you turn it on, set the Boost Threshold for when the lift should start. This changes what you hear, not what your microphone sends. Default is **Off**.
 
@@ -115,6 +131,11 @@ Advanced Settings keep the Basic controls above. Here is what they add.
 * **Congestion Priority** chooses what your camera preserves when the network struggles. **Balanced** lets WebRTC decide between resolution and frame rate. **Prefer Smooth Video** keeps frame rate by reducing resolution. **Prefer Sharp Details** keeps resolution by reducing frame rate. Default is **Balanced**.
 
 #### Codec & Hardware
+
+In the graphics hardware list, **In use** identifies an active graphics device reported by the system.
+The operating system chooses the encoder. This list has no GPU picker. Use active outbound WebRTC stats to confirm whether a call used hardware encoding.
+Turning **Hardware Acceleration** on or off requires **Apply & Restart**. Changing the preferred codec alone does not require a shell restart.
+
 
 This area shows the codecs your device can use and, when available, whether the active outbound path uses hardware or software encoding. The list can change with your device, browser, and call.
 

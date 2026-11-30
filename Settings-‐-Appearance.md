@@ -92,3 +92,13 @@ Default is Close [X].
 Minimize the window to your operating system's usual minimized-window location. Concord Voice keeps running, and you can restore its window when you need it.
 
 Default is Minimize [-].
+
+## Menu Bar Icon or Tray Icon
+
+Open **Appearance** and expand **Menu Bar Icon** on macOS or **Tray Icon** on Windows and Linux.
+This card sits inside the pane. It has no separate entry in the section list.
+Choose **Automatic**, **Light**, **Dark** or **Colour**, then select **Apply**.
+
+On macOS, Automatic follows the menu bar appearance and uses status colors. On other systems, Automatic uses the full-color icon.
+If the icon disappears against your taskbar, try Light on dark backgrounds or Dark on light backgrounds.
+**Client Behavior** controls what closing the window does. Changing the icon style only changes its appearance.

@@ -55,6 +55,13 @@ Concord Voice plays its own alert sounds for enabled events. Use Master Volume a
 
 Default is On.
 
+### Master and category volumes
+
+Use **Master volume** to raise or lower notification audio together. Five controls cover message, mention, DM, friend request and voice event sounds.
+Each category has its own switch and volume. Its effective volume also depends on the master level.
+If messages sound right but join and leave sounds interrupt a call, lower **Voice event sounds**.
+For a quiet desktop without changing your presence, use **Pause Notifications** under Desktop Notifications.
+
 ### Suppress when focused
 
 When Concord Voice is focused on the conversation that produced an alert, this setting suppresses its desktop popup and sound. You are already looking at the message.

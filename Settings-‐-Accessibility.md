@@ -8,6 +8,8 @@ Try these with your usual window size and a real conversation open. The preview 
 UI Scale changes the size of the whole interface. **Reset** returns the choice to **100%**.
 Your window width can limit the applied size. The client shows a hint when that happens.
 Widen the window if you want to use a larger scale.
+A shell with the zoom control offers 50% to 200% in five-point increments. Older shells offer 85% to 130%.
+For example, selecting 150% in a narrow window can leave the applied scale below 150%. Your selection stays available as the window grows.
 
 Font Size still lives under [Appearance → Application Font](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Appearance#font-size).
 Font Size and UI Scale work together, so try them with your usual window size.
@@ -46,7 +48,7 @@ Default is **Auto**.
 
 Turn this on to apply OpenDyslexic across the app.
 It overrides theme and other font choices and locks the Appearance font picker while enabled.
-Turn it off to choose fonts in Appearance again.
+The locked font options remain reachable with the keyboard. Their explanation includes a link back to this toggle. Turn it off to restore the font you selected before enabling dyslexic support.
 
 Default is **Off**.
 

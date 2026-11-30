@@ -1,12 +1,35 @@
 [Home](https://github.com/Concord-Voice/Desktop/wiki/Home)
 
+**Set up**
+
 * [Installing](https://github.com/Concord-Voice/Desktop/wiki/Installing)
 * [Getting around](https://github.com/Concord-Voice/Desktop/wiki/Getting-Around)
+* [Connect to a self-hosted service](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)
 * [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety)
-* [Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)
+
+**Talk and organize**
+
+* [Friends, groups, and invites](https://github.com/Concord-Voice/Desktop/wiki/Friends-groups-and-invites)
+* [Sending and managing messages](https://github.com/Concord-Voice/Desktop/wiki/Sending-and-managing-messages)
+* [Files and GIFs](https://github.com/Concord-Voice/Desktop/wiki/Sending-files-and-GIFs)
+* [Find older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages)
+* [Retention, pins, and removal](https://github.com/Concord-Voice/Desktop/wiki/Keeping-and-removing-messages)
+* [Calls and screen sharing](https://github.com/Concord-Voice/Desktop/wiki/Calls-and-screen-sharing)
+* [Manage a community](https://github.com/Concord-Voice/Desktop/wiki/Managing-a-community)
+
+**Get help**
+
 * [Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)
+* [Recover an account](https://github.com/Concord-Voice/Desktop/wiki/Recovering-your-account)
+* [Updates](https://github.com/Concord-Voice/Desktop/wiki/Updates-and-update-problems)
+* [Privacy and reporting](https://github.com/Concord-Voice/Desktop/wiki/Privacy-and-reporting)
+
+**Under the hood**
+
 * [How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works)
-* [Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages)
+* [Build and check Desktop](https://github.com/Concord-Voice/Desktop/wiki/Building-and-checking-Desktop)
+
+[Settings by task](https://github.com/Concord-Voice/Desktop/wiki/Settings-by-task)
 
 [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings)
 

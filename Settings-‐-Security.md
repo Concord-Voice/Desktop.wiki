@@ -36,10 +36,12 @@ Choose a device you trust to help recover your account if you are locked out.
 ### Recovery Circle
 
 Concord Voice splits your encrypted-message private key into shares and encrypts one share for each trusted contact. Choose two to seven contacts, then set how many must help restore the key. At least two are required. No single contact can reconstruct the full key alone.
+Desktop currently pauses recovery through an enrolled circle. Use another method in [Recovering your account](https://github.com/Concord-Voice/Desktop/wiki/Recovering-your-account).
 
 ## SSO Security
 
-Single sign-on (SSO) lets you sign in with Apple or Google.
+A managed service can offer Apple or Google sign-in. Self-hosted services advertise password sign-in.
+These provider settings apply to linked identities. If the account settings fail to load, select **Reload SSO security settings** before changing them.
 
 * **Trust SSO provider verification** - This lets a sign-in through that provider bypass Concord Voice's MFA check. Keep it off unless you have strong MFA on the provider account.
 

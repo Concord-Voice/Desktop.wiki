@@ -1,19 +1,32 @@
-Welcome to the Concord Voice Desktop wiki!
+Use these guides to set up Concord Voice Desktop, talk with your community, or get a call working again.
 
-The desktop app is how you join servers, talk, and chat from your computer. Get the newest version from the [Releases page](https://github.com/Concord-Voice/Desktop/releases/latest).
+## Start here
 
-## New here?
+1. [Install Desktop](https://github.com/Concord-Voice/Desktop/wiki/Installing) and choose the package for your operating system and chip.
+2. Connect to CVNet or [connect to a self-hosted service](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server).
+3. [Find your way around the window](https://github.com/Concord-Voice/Desktop/wiki/Getting-Around) and [set up account recovery](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety).
 
-* **[Installing](https://github.com/Concord-Voice/Desktop/wiki/Installing)** - Pick the right file for your computer and get set up.
-* **[Getting around](https://github.com/Concord-Voice/Desktop/wiki/Getting-Around)** - A tour of the main window, voice controls, and keyboard shortcuts.
-* **[Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety)** - Ten minutes of setup that keeps your account and your history yours.
-* **[Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)** - Use the app with a server someone runs themselves.
-* **[Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)** - Fixes for the usual microphone, camera, and update problems.
+## What are you trying to do?
 
-## How Desktop works
+| I want to… | Open this guide |
+| --- | --- |
+| Add a friend, form a group, or join with an invite | [Friends, groups, and invites](https://github.com/Concord-Voice/Desktop/wiki/Friends-groups-and-invites) |
+| Send, reply, edit, or check a message that failed | [Sending and managing messages](https://github.com/Concord-Voice/Desktop/wiki/Sending-and-managing-messages) |
+| Share a file, understand its size limit, or send a GIF | [Sending files and GIFs](https://github.com/Concord-Voice/Desktop/wiki/Sending-files-and-GIFs) |
+| Find an old message or understand a partial search | [Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages) |
+| Pin messages, hide a thread, set a timer, or purge a range | [Keeping and removing messages](https://github.com/Concord-Voice/Desktop/wiki/Keeping-and-removing-messages) |
+| Join voice, share an application, or watch someone's screen | [Calls and screen sharing](https://github.com/Concord-Voice/Desktop/wiki/Calls-and-screen-sharing) |
+| Create channels, assign a role, or moderate a community | [Managing a community](https://github.com/Concord-Voice/Desktop/wiki/Managing-a-community) |
+| Find the setting for a specific task | [Settings by task](https://github.com/Concord-Voice/Desktop/wiki/Settings-by-task) |
 
-* **[How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works)** - Follow a message, a search, or a voice call through the desktop app.
-* **[Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages)** - Pick a search scope and read the progress line.
+## When something goes wrong
+
+* **Nobody can hear me** - Start with [microphone checks](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting#nobody-can-hear-me).
+* **My screen share has no sound** - Check what your source can send in the [screen audio table](https://github.com/Concord-Voice/Desktop/wiki/Calls-and-screen-sharing#send-the-right-sound).
+* **I lost a sign-in method or password** - Use [Recovering your account](https://github.com/Concord-Voice/Desktop/wiki/Recovering-your-account).
+* **My version looks different or an update was refused** - Read [Updates and update problems](https://github.com/Concord-Voice/Desktop/wiki/Updates-and-update-problems).
+* **I need to share a report** - Check [Privacy and reporting](https://github.com/Concord-Voice/Desktop/wiki/Privacy-and-reporting).
+* **Something else happened** - Start with [Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting).
 
 ## Settings guides
 
@@ -30,9 +43,8 @@ The eight settings guides cover:
 * **[Accessibility](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-Accessibility)** - Adjust the display, motion, and text-to-speech playback.
 * **[About & Updates](https://github.com/Concord-Voice/Desktop/wiki/Settings-%E2%80%90-About-%26-Updates)** - Check versions, updates, device permissions, and legal documents.
 
-## Good to know
+## Implementation and service operation
 
-The settings guides describe current controls, including features marked as planned or unavailable.
-See [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings) for the menu's rollout note.
+Follow a message, search, or call through the client in [How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works). For code ownership, read the [Desktop architecture](https://github.com/Concord-Voice/Desktop/blob/main/docs/architecture.md). To check a local change, use [Building and checking Desktop](https://github.com/Concord-Voice/Desktop/wiki/Building-and-checking-Desktop).
 
-Server operators can find self-hosting guides in the [Self-Hosted wiki](https://github.com/Concord-Voice/Self-Hosted/wiki).
+If you run the service, use the [Self-Hosted wiki](https://github.com/Concord-Voice/Self-Hosted/wiki) for installation and operator settings. For the installed app, check the [latest release](https://github.com/Concord-Voice/Desktop/releases/latest) and [Desktop changelog](https://github.com/Concord-Voice/Desktop/blob/main/CHANGELOG.md). The changelog separates released features from changes still under **Prerelease**.

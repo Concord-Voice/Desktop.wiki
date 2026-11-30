@@ -47,6 +47,12 @@ On macOS, use **Cmd** where this table says **Ctrl**.
 | Previous or next unread channel | Alt + Shift + Up or Down |
 | Close a dialog | Esc |
 
+## What to open next
+
+* To use a friend code, start a group, or invite someone, see [Friends, groups, and invites](https://github.com/Concord-Voice/Desktop/wiki/Friends-groups-and-invites).
+* To reply, pin, or check whether a message arrived, see [Sending and managing messages](https://github.com/Concord-Voice/Desktop/wiki/Sending-and-managing-messages).
+* To watch another person's screen or share application audio, see [Calls and screen sharing](https://github.com/Concord-Voice/Desktop/wiki/Calls-and-screen-sharing).
+
 ## Settings
 
 Select the gear icon in your user panel, or press Ctrl + ,. The [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings) guides explain every page.

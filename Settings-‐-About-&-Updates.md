@@ -17,7 +17,7 @@ Legal & Attribution appears above Third-Party Services. Open a document to read 
 * **License** - The license terms for Concord Voice.
 * **Privacy Policy** - How Concord Voice handles data.
 * **Terms of Service** - The terms for using the service.
-* **Third-Party Software Disclosure** - Software notices, licenses, and credits from the application's `NOTICE.md`.
+* **Third-Party Attribution and Disclosure** - Software notices, licenses and credits. Earlier interfaces label this **Third-Party Software Disclosure**.
 
 The reader displays the owning document with its headings, lists, tables, and supported links.
 Some source citations appear as plain text when no public destination is available.
@@ -85,4 +85,6 @@ This page manages the operating system's permission for those features.
 ## Developer
 
 **Developer Mode** opens or closes the interface's developer tools. The choice persists across restarts.
+
+Current source also includes **Developer Agreements** here. Open **Contributor License Agreement** or **Add-on and Integration Permission** to read the agreement in Settings. A build with the earlier reader has no Developer Agreements subsection.
 It is an Alpha debugging control. You do not need it for ordinary calls or chats.

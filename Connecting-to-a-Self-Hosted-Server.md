@@ -11,6 +11,12 @@ CVNet is our hosted service. Each self-hosted service opens in its own view and 
 
 The shell remembers approved connections across restarts. If you join a call on another connection, the app asks what to do with the current call. See [How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works#when-you-join-voice).
 
+## If sign-in works on CVNet but fails here
+
+CVNet and a self-hosted service keep separate accounts. Use the address and account supplied by this service. If its certificate fails, ask the operator to verify its certificate and host name. If you use a private certificate authority, verify it with the operator before changing the operating system trust store.
+
+An approved service can still lack a newer feature. For example, an older server may refuse a new friend-request privacy setting. Check the save result. Ask the operator about their server version if the setting fails.
+
 ## What the server needs
 
 If the check fails, give this list to the server's operator:
