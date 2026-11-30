@@ -26,6 +26,11 @@ You can pop out the voice controls into their own small window. On macOS and Win
 Select **Direct Messages** in the server bar. From there you can add friends, start a conversation, or create a group.
 Your device encrypts every direct message before it leaves. Our servers cannot read it.
 
+## Find an old message
+
+Open **Search messages** in a channel or direct message. When you search across a server, Desktop includes channels you can read.
+Check how far back the app has searched before you rule out a match. See [Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages).
+
 ## Keyboard shortcuts
 
 On macOS, use **Cmd** where this table says **Ctrl**.

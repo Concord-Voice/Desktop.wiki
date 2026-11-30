@@ -10,6 +10,11 @@ The desktop app is how you join servers, talk, and chat from your computer. Get 
 * **[Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)** - Use the app with a server someone runs themselves.
 * **[Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)** - Fixes for the usual microphone, camera, and update problems.
 
+## How Desktop works
+
+* **[How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works)** - Follow a message, a search, or a voice call through the desktop app.
+* **[Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages)** - Pick a search scope and read the progress line.
+
 ## Settings guides
 
 Start with [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings) for a tour of the desktop client.

@@ -5,6 +5,8 @@
 * [Account safety](https://github.com/Concord-Voice/Desktop/wiki/Account-Safety)
 * [Connecting to a self-hosted server](https://github.com/Concord-Voice/Desktop/wiki/Connecting-to-a-Self-Hosted-Server)
 * [Troubleshooting](https://github.com/Concord-Voice/Desktop/wiki/Troubleshooting)
+* [How it works](https://github.com/Concord-Voice/Desktop/wiki/How-it-works)
+* [Finding older messages](https://github.com/Concord-Voice/Desktop/wiki/Finding-older-messages)
 
 [Settings](https://github.com/Concord-Voice/Desktop/wiki/Settings)
 
